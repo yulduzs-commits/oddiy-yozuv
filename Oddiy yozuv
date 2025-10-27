@@ -1,0 +1,11 @@
+#include <iostream>
+using namespace std;
+
+void myFunktion(){
+    cout<< "dasturlash.uz";
+}
+int main(){
+    myFunktion();
+    
+    return 0;
+}
